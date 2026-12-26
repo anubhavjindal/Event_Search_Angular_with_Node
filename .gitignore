@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# Build output
+bin/
+gen/
+dist/
+build/
+*.class
+*.apk
+
+# Local config (machine-specific paths)
+local.properties
+
+# Dependencies
+node_modules/
